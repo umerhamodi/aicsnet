@@ -1,10 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-label="AICSNET logo">
-<rect width="720" height="220" rx="28" fill="#ffffff"/>
-<g stroke="#ff6a00" stroke-width="9" stroke-linecap="round">
-<path d="M92 42 L52 104 L92 164 L140 104 Z M92 42 L92 164 M52 104 L140 104 M52 164 L140 164 M52 104 L52 164 M140 104 L140 164" fill="none"/>
-</g>
-<g fill="#ff6a00"><circle cx="92" cy="38" r="17"/><circle cx="48" cy="104" r="16"/><circle cx="144" cy="104" r="16"/><circle cx="48" cy="168" r="16"/><circle cx="96" cy="168" r="16"/><circle cx="144" cy="168" r="16"/></g>
-<text x="190" y="100" font-family="Arial,Helvetica,sans-serif" font-size="64" font-weight="900" letter-spacing="3" fill="#222">AICS<tspan fill="#ff6a00">NET</tspan></text>
-<text x="194" y="140" font-family="Arial,Helvetica,sans-serif" font-size="19" letter-spacing="3" fill="#444">AI · CYBERSECURITY · IT SOLUTIONS</text>
-<text x="194" y="172" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="6" fill="#ff8a2a">INNOVATE · AUTOMATE · SECURE</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-label="AICSNET logo"><rect width="720" height="220" fill="#fff"/>
+<g stroke="#ff6a00" stroke-width="8"><path d="M120 45 L88 98 L140 98 L112 150 M88 98 L112 150 M52 150 L112 150 M140 98 L168 150" fill="none"/></g>
+<g fill="#ff6a00"><circle cx="122" cy="38" r="20"/><circle cx="86" cy="100" r="21"/><circle cx="142" cy="100" r="21"/><circle cx="48" cy="152" r="20"/><circle cx="112" cy="152" r="20"/><circle cx="172" cy="152" r="20"/></g>
+<text x="215" y="100" font-family="Arial" font-size="62" font-weight="900" fill="#222">AICS<tspan fill="#ff6a00">NET</tspan></text>
+<text x="218" y="140" font-family="Arial" font-size="19" letter-spacing="3" fill="#444">AI · CYBERSECURITY · IT SOLUTIONS</text>
+<text x="218" y="172" font-family="Arial" font-size="16" letter-spacing="6" fill="#ff6a00">INNOVATE · AUTOMATE · SECURE</text></svg>
