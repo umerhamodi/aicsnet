@@ -1,12 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="AICSNET logo">
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00f5ff"/><stop offset=".55" stop-color="#7c4dff"/><stop offset="1" stop-color="#ff2ea6"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect width="640" height="220" rx="28" fill="#030308"/>
-<g filter="url(#glow)" fill="none" stroke="url(#g)" stroke-width="7" stroke-linejoin="round">
-<path d="M92 24 150 48v58c0 43-24 72-58 90C58 178 34 149 34 106V48Z"/>
-<path d="M92 58 58 142M92 58l34 84M72 112h40"/>
-<circle cx="92" cy="58" r="7" fill="#00f5ff"/><circle cx="58" cy="142" r="7" fill="#ff2ea6"/><circle cx="126" cy="142" r="7" fill="#7c4dff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-label="AICSNET logo">
+<rect width="720" height="220" rx="28" fill="#0b0b10"/>
+<g stroke="#ff6a00" stroke-width="9" stroke-linecap="round">
+<path d="M92 42 L52 104 L92 164 L140 104 Z M92 42 L92 164 M52 104 L140 104 M52 164 L140 164 M52 104 L52 164 M140 104 L140 164" fill="none"/>
 </g>
-<text x="178" y="102" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="900" letter-spacing="3" fill="#fff">AICS<tspan fill="url(#g)">NET</tspan></text>
-<text x="182" y="140" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="4" fill="#aeb8ff">AI · CYBERSECURITY · DEVELOPMENT</text>
-<text x="182" y="170" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="7" fill="#00f5ff">INNOVATE · AUTOMATE · SECURE</text>
+<g fill="#ff6a00"><circle cx="92" cy="38" r="17"/><circle cx="48" cy="104" r="16"/><circle cx="144" cy="104" r="16"/><circle cx="48" cy="168" r="16"/><circle cx="96" cy="168" r="16"/><circle cx="144" cy="168" r="16"/></g>
+<text x="190" y="100" font-family="Arial,Helvetica,sans-serif" font-size="64" font-weight="900" letter-spacing="3" fill="#fff">AICS<tspan fill="#ff6a00">NET</tspan></text>
+<text x="194" y="140" font-family="Arial,Helvetica,sans-serif" font-size="19" letter-spacing="3" fill="#d8d8e2">AI · CYBERSECURITY · IT SOLUTIONS</text>
+<text x="194" y="172" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="6" fill="#ff8a2a">INNOVATE · AUTOMATE · SECURE</text>
 </svg>
